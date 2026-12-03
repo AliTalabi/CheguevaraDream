@@ -123,6 +123,7 @@
       <workItem from="1792777785652" duration="25000" />
       <workItem from="1793789411854" duration="432000" />
       <workItem from="1794584482174" duration="47000" />
+      <workItem from="1794681851064" duration="23000" />
     </task>
     <task id="LOCAL-00001" summary="test">
       <option name="closed" value="true" />
@@ -340,7 +341,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794584519001</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="test map">
+      <option name="closed" value="true" />
+      <created>1794681865949</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1794681865949</updated>
+    </task>
+    <option name="localTasksCounter" value="29" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
