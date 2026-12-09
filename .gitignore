@@ -1,3 +1,5 @@
 main.py
-.venv
-.idea
+.idea/
+.venv/
+__pycache__/
+*.pyc
